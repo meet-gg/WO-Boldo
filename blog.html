@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blogs</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300..800&family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="blog.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <a href="./index.html"
+          ><img class="logo" src="assets/Logo.png" alt="Boldo Logo"
+        /></a>
+        <ul class="navbar-options">
+          <li><a href="./blog.html" class="navbar-font">Blog</a></li>
+          <li>
+            <a href="#" id="dropdown" class="navbar-font"
+              >Services
+              <img class="vector" src="assets/Vector.png" alt="" />
+              <ul class="dropdown-content">
+                <li>Service 1</li>
+                <li>Service 2</li>
+              </ul>
+            </a>
+          </li>
+          <li><a href="#" class="navbar-font">About</a></li>
+          <li><a href="#" class="navbar-font login-btn">Log In</a></li>
+        </ul>
+        <img class="navbar-icon" src="assets/pepicons-pop_menu.png" alt="" />
+      </nav>
+    </header>
+
+    <section class="container">
+      <div class="blog-header">
+        <div>
+          <h3>Blog</h3>
+          <h1>Thoughts and words</h1>
+          <p>
+            Funding handshake buyer business-to-business metrics iPad
+            partnership. First mover advantage innovator success deployment
+            non-disclosure.
+          </p>
+        </div>
+
+        <button class="blog-btn" id="blogBtn">
+          <div class="add-btn">
+            <img class="add-blog-btn" src="assets/plus_icon.png" alt="Add Blog" />
+            <img class="add-blog-btn-hover" src="assets/add_hover.png" alt="">
+            <span class="btn-text">Add Blog</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <section class="blog container">
+      <div class="blog-grid">
+        <!-- <div class="blog-card">
+          <img src="assets/b1.png" alt="" />
+
+          <div class="blog-meta">
+            <div class="category-date">
+              <span class="category">Category</span>
+              <span class="date">November 22, 2021</span>
+            </div>
+            <div class="edit-delete-icon">
+              <div class="icon-btn edit-btn">
+                <img src="assets/edit.png" alt="" />
+              </div>
+              <div class="icon-btn delete-btn">
+                <img src="assets/delete.png" alt="" />
+              </div>
+            </div>
+          </div>
+
+          <p class="blog-text">
+            Pitch termsheet backing validation focus release. Pitch termsheet
+            backing validation focus release.
+          </p>
+
+          <div class="blog-author">
+            <img src="assets/u1.png" alt="" />
+            <div>
+              <div>Chandler Bing</div>
+              <strong>Category@gmail.com</strong>
+              <div   class="mobile-number">9090127932</div>
+            </div>
+          </div>    
+        </div> -->
+      </div>
+    </section>
+    <div class="view-more">
+      <button class="btn-outline">View more</button>
+    </div>
+
+    <section class="blog-form">
+      <div id="form" class="modal">
+        <div class="form-content">
+          <span class="close">&times;</span>
+          <form class="blog-form" id="blogForm">
+            <h2>Add Blog</h2>
+            <div class="form-scroll">
+              <div class="blog-input">
+                <label for="name">Name<span class="asterisk">*</span> : </label>
+                <input id="name" type="text" placeholder="Enter Name" autofocus />
+                <div id="nameError" class="formError"></div>
+              </div>
+              <div class="blog-input">
+                <label for="email"
+                  >Email<span class="asterisk">*</span> :
+                </label>
+                <input id="email" type="text" placeholder="Enter email" />
+                <div id="emailError" class="formError"></div>
+              </div>
+              <div class="blog-input"></div>
+              <label for="tel"
+                >Phone no<span class="asterisk">*</span> :
+              </label>
+              <input id="tel" type="tel" inputmode="numeric" pattern="[0-9]{10}" placeholder="Enter phone no" />
+              <div id="telError" class="formError"></div>
+              <div class="blog-input"></div>
+              <label for="profile-image">Profile photo : </label>
+              <div class="file-remove">
+                <input id="profile-image" type="file" />
+                <span class="remove-file remove-profile-image">&times;</span>
+              </div>
+              <div id="profileImageError" class="formError"></div>
+              <div class="blog-input">
+                <label for="blog-titles"
+                  >Blog Title<span class="asterisk">*</span> :
+                </label>
+                <input id="blog-titles" type="text" placeholder="Enter title" />
+                <div id="BlogTitlesError" class="formError"></div>
+              </div>
+              <div class="blog-input">
+                <label for="description"
+                  >Description<span class="asterisk">*</span> :
+                </label>
+                <textarea id="description" cols="28" rows="5"></textarea>
+                <div id="descriptionError" class="formError"></div>
+              </div>
+              <div class="blog-input">
+                <label for="blog-image"
+                  >Blog Image<span class="asterisk">*</span> :
+                </label>
+                <div class="file-remove">
+                  <input id="blog-image" type="file" />
+                  <span
+                    class="remove-file remove-blog-image"
+                    data-input="blog-image"
+                    >&times;</span
+                  >
+                </div>
+                <div id="blogImageError" class="formError"></div>
+              </div>
+            </div>
+            <div class="btns">
+              <button class="submit" type="submit">Submit</button>
+              <button class="reset-form" type="button">Reset</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="cta container">
+      <div class="cta-box">
+        <div class="cta-bg-circle"></div>
+        <h2>
+          An enterprise template to ramp<br />
+          up your company website
+        </h2>
+
+        <div class="cta-form">
+          <input type="email" placeholder="Your email address" />
+          <button class="cta-btn">Start now</button>
+        </div>
+      </div>
+    </section>
+    <footer class="footer container">
+      <div class="footer-wrapper">
+        <div class="footer-left">
+          <div class="footer-logo">
+            <img src="assets/Logo.png" alt="Boldo Logo" />
+          </div>
+          <p>
+            Social media validation business model canvas graphical user
+            interface launch party creative facebook iPad twitter.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4>Landings</h4>
+            <ul>
+              <li><a class="footer-pages" href="#">Home</a></li>
+              <li><a class="footer-pages" href="#">Products</a></li>
+              <li><a class="footer-pages" href="#">Services</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Company</h4>
+            <ul>
+              <li><a class="footer-pages" href="#">Home</a></li>
+              <li class="hiring">
+                <a class="footer-pages" href="#">Careers</a>
+                <span class="badge">Hiring!</span>
+              </li>
+              <li><a class="footer-pages" href="#">Services</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h4>Resources</h4>
+            <ul>
+              <li><a class="footer-pages" href="#">Blog</a></li>
+              <li><a class="footer-pages" href="#">Products</a></li>
+              <li><a class="footer-pages" href="#">Services</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="copyright">All rights reserved.</p>
+    </footer>
+
+    <script src="blog.js"></script>
+  </body>
+</html>

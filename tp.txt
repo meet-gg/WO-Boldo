@@ -1,0 +1,18 @@
+remove minus margin 
+in form appear all errors
+add cross icon for image remove in form
+clear all error after submit or update form
+reset form
+
+
+
+js variable name
+css media query
+find map filter record fix
+in form add validaion like input not found
+button color change
+
+
+button change
+text not allow in phone number
+paragraph 2 line
